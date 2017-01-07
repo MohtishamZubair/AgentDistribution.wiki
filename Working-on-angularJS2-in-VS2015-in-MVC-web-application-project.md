@@ -1,0 +1,70 @@
+You need to first of all install Typescript, Node.js + npm (node package manager)
+
+For Type Script you can install it from VS2015(Update 3)
+
+Tools > Extensions ... 
+
+![select extension from tools](https://github.com/MohtishamZubair/AgentDistribution/blob/master/src/wiki/SetNugetPackage.png)
+
+then on open dialog select **online** option like ![select on line ](https://github.com/MohtishamZubair/AgentDistribution/blob/master/src/wiki/ExtensionsPackages2Online.png)
+
+then type search box for typescript and in results latest typescript on this date 8 jan'17 it was TS version 2.0.6
+
+![select on lastest TS ](https://github.com/MohtishamZubair/AgentDistribution/blob/master/src/wiki/ExtensionsPackages3Online.png)
+Then select download and follow screen to install as screen guide you
+
+![select on download TS ](https://github.com/MohtishamZubair/AgentDistribution/blob/master/src/wiki/ExtensionsPackages4Online.png)
+
+
+After successful installation restart the Visual Studio. Now on Typescript will be enable in all projects. If you don't want to install it via VS2015 then you can go to Typescript site and install it from installer as well.
+
+https://www.microsoft.com/en-us/download/details.aspx?id=48593
+
+## Installing Node.js + npm
+
+After that install Node.js + npm from their site. Make sure you should be able to run node and npm commands through out your system. i.e. node and npm exe should be added to your path variables. Plz follow instructions from their site carefully. 
+
+https://nodejs.org/en/download/
+
+
+Now you are all most ready for angular 2 setup in VS.
+
+## Test typescript simple project
+
+Then follow this tutorial to check things are working for Typescript. Don't follow complete article only for typescript is running well. And stop following when you reach **Add Angular 2**
+
+[Typescript installation test in VS2015](https://github.com/Microsoft/TypeScript-Handbook/blob/master/pages/tutorials/ASP.NET%204.md)
+
+And when you reached successfully to 
+
+**Add Angular 2**
+
+Then stop following article 
+
+##  Setup for Angular 2
+
+Then simple performs following steps to work with AngularJS 2 
+
+Now what you need to do is simply copy zip from 
+
+[angular setup zip](https://github.com/MohtishamZubair/AgentDistribution/blob/master/AngularVS2015Setup/vs2015Angularjs2setup8jan0136PST.zip)
+
+And unzip it on root of your project. Then include these folders and files in your project by right click on project name and select "include in project" option.
+
+1. package.json
+2. systemjs.config.js
+3. app [folder] containing two ts files
+
+Mean while two files under Views folder also changes i.e. _layouts.cshtml and index.cshtml
+
+
+No need to include any other files or folders like "node_modules".
+
+ That's it. Now refresh the browser you should see this message
+
+### angular2 has been set!
+
+And if not then you need to check node_modules folder on root 
+
+
+
