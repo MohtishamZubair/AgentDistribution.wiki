@@ -64,6 +64,8 @@ No need to include any other files or folders like "node_modules".
 
 ### angular2 has been set!
 
+As angular2 has been setup now no need to build the project or run separate npm start or install command from command prompt
+
 And if not then you need to check node_modules folder on root 
 
 
