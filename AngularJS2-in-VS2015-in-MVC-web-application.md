@@ -31,9 +31,9 @@ https://nodejs.org/en/download/
 
 Now you are all most ready for angular 2 setup in VS.
 
-## Test typescript simple project
+## Test typescript simple project in MVC 5 Web Application
 
-Then follow this tutorial to check things are working for Typescript. Don't follow complete article only for typescript is running well. And stop following when you reach **Add Angular 2**
+Then follow this tutorial mentioned in link on typescript github repository to check things are working for Typescript. In fact this repository also containing action namely typescriptset which is extracted from this same link. Don't follow complete article only for typescript is running well. And stop following when you reach **Add Angular 2**
 
 [Typescript installation test in VS2015](https://github.com/Microsoft/TypeScript-Handbook/blob/master/pages/tutorials/ASP.NET%204.md)
 
