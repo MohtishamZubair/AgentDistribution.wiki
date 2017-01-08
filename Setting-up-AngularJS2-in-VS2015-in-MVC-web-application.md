@@ -24,16 +24,13 @@ https://www.microsoft.com/en-us/download/details.aspx?id=48593
 
 ## Installing Node.js + npm
 
-After that install Node.js + npm from their site. Make sure you should be able to run node and npm commands through out your system. i.e. node and npm exe should be added to your path variables. Plz follow instructions from their site carefully. 
-
-https://nodejs.org/en/download/
-
+After that install Node.js + npm from [their site](https://nodejs.org/en/download/), in fact no need of node.js server as visual studio has its own debugging express server, however VS2015 needs npm to resolve dependencies mention in package.json file. Make sure you should be able to run node and npm commands from anywhere in  your system via command line i.e. node and npm exe should be added to your path variables. Plz follow instructions from their site carefully. 
 
 Now you are all most ready for angular 2 setup in VS.
 
 ## Test typescript simple project in MVC 5 Web Application
 
-Then follow this tutorial mentioned in link on typescript github repository to check things are working for Typescript. In fact this repository also containing action namely typescriptset which is extracted from this same link. Don't follow complete article only for typescript is running well. And stop following when you reach **Add Angular 2**
+Then follow this tutorial mentioned in link [Typescript installation test in VS2015](https://github.com/Microsoft/TypeScript-Handbook/blob/master/pages/tutorials/ASP.NET%204.md) on typescript github repository to check things are working for Typescript. In fact this repository also contains action namely typescriptset in home controller, which is extracted from this same link. Don't follow complete article only for typescript is running well. And stop following when you reach **Add Angular 2**
 
 [Typescript installation test in VS2015](https://github.com/Microsoft/TypeScript-Handbook/blob/master/pages/tutorials/ASP.NET%204.md)
 
@@ -53,14 +50,13 @@ Now what you need to do is simply copy zip from
 
 And unzip it on root of your project. Then include these folders and files in your project by right click on project name and select "include in project" option.
 
-1. package.json
+1. package.json ( contains dependencies and required angular2 modules along with their version, extracted from Angular2 repository)
 2. systemjs.config.js
 3. app [folder] containing two ts files
 
 Mean while two files under Views folder also changes i.e. _layouts.cshtml and index.cshtml
 
-
-No need to include any other files or folders like "node_modules".
+No need to include any other files or folders like "node_modules", it should be generated automatically. Now press F5 to run application in debugging mode.
 
  That's it. Now refresh the browser you should see this message
 
@@ -68,7 +64,9 @@ No need to include any other files or folders like "node_modules".
 
 As angular2 has been setup now no need to build the project or run separate npm start or install command from command prompt
 
-And if not then you need to check node_modules folder on root 
+## Note
+- Try to run all installation using administrator privileges and also the VS2015.
+- Node_modules folder should be generated automatically based on package.json file on root.
 
 
 
