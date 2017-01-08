@@ -52,7 +52,7 @@ Then simple performs following steps to work with AngularJS 2
 
 Now what you need to do is simply copy zip from 
 
-[angular setup zip](https://github.com/MohtishamZubair/AgentDistribution/blob/master/AngularVS2015Setup/vs2015Angularjs2setup8jan0136PST.zip)
+[angular setup zip](https://github.com/MohtishamZubair/AgentDistribution/blob/master/AngularVS2015Setup/vs2015Angularjs2setup8jan0136PST.zip). This zip is prepared for VS2015 Community for making changes in package.json & tsconfig.json from [angularjs2 github repository](https://github.com/angular/quickstart)
 
 And unzip it on root of your project. Then include these folders and files in your project by right click on project name and select "include in project" option.
 
