@@ -1,4 +1,10 @@
-Currently lots of articles are available on net. But none able to enable single setup to work on Angular2 + typescript in VS2015 community (Update 3). You've to run npm install & also npm start command on command prompt to run the project and enable auto compile, as these commands do start Node.JS server and also auto compiling option for typescript changes. Mean while your mvc based application is also not compile-able or build-able. In following walk through you will be able successfully work on Angular2 without need to run above mention commands just refresh browser and your changes will be there and also MVC application is also build-able & compile-able.
+Currently lots of articles are available on net. But none able to enable single setup to work on Angular2 + typescript in VS2015 community (Update 3). You've to run npm install & also npm start commands on command line to run the project and enable auto compile, as these commands do start Node.JS server (which is not required in VS2015) and also auto compiling option for typescript changes. Mean while your mvc based application is also not compile-able or build-able. In following walk through you will be able successfully work on Angular2 without need to run above mention commands just run application in debugging mode (F5) or without it (Ctrl + F5) and your changes of Typescript files will be there in browser refresh and also MVC application build will be successful. Let's start it by following steps
+
+- Install Typescript
+- Install Node.Js & Npm
+- Setup for Angular 2
+
+## Install Typescript
 
 You need to first of all install Typescript, Node.js + npm (node package manager)
 
@@ -28,7 +34,7 @@ After that install Node.js + npm from [their site](https://nodejs.org/en/downloa
 
 Now you are all most ready for angular 2 setup in VS.
 
-## Test typescript simple project in MVC 5 Web Application
+### Test typescript simple project in MVC 5 Web Application
 
 Then follow this tutorial mentioned in link [Typescript installation test in VS2015](https://github.com/Microsoft/TypeScript-Handbook/blob/master/pages/tutorials/ASP.NET%204.md) on typescript github repository to check things are working for Typescript. In fact this repository also contains action namely typescriptset in home controller, which is extracted from this same link. Don't follow complete article only for typescript is running well. And stop following when you reach **Add Angular 2**
 
